@@ -1,7 +1,7 @@
 Summary:	A utility to save, restore and reboot Grandstream Budgetone phones
 Name:		gsutil
 Version:	3.0
-Release:	6
+Release:	7
 License:	GPL
 Group:		System/Servers
 URL:		https://www.pkts.ca/gsutil.shtml
